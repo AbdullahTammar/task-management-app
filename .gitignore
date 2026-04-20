@@ -23,6 +23,9 @@ obj/
 *.db-shm
 *.db-wal
 
+# Tooling
+.claude/
+
 # OS / Editors
 .DS_Store
 Thumbs.db
